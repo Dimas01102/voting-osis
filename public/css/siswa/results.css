@@ -1,0 +1,878 @@
+/* Hero Section - Reuse from voting */
+.hero-section {
+    position: relative;
+    padding: 2.5rem 0 2rem;
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.hero-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(16, 185, 129, 0.1) 100%),
+        repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.05) 35px, rgba(255,255,255,.05) 70px);
+    z-index: 0;
+}
+
+/* School Banner - Reuse from voting */
+.school-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+.school-logo-wrapper {
+    flex-shrink: 0;
+}
+
+.school-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.school-info {
+    text-align: left;
+}
+
+.school-name {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1f2937;
+    margin: 0;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.school-tagline {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin: 0.25rem 0 0;
+    font-weight: 500;
+}
+
+/* Page Header - Reuse from voting */
+.page-header {
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.page-title {
+    color: #0077ff;
+    font-size: 2rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    flex-wrap: wrap;
+}
+
+.page-title i {
+    font-size: 1.8rem;
+}
+
+.page-subtitle {
+    color: #000;
+    font-size: 1rem;
+    opacity: 0.95;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 0;
+    line-height: 1.5;
+    padding: 0 1rem;
+}
+
+/* Stats Banner for Results */
+.results-stats {
+    margin-bottom: 2.5rem;
+}
+
+.stats-banner {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 140px;
+}
+
+.stat-item i {
+    font-size: 2rem;
+    color: #3b82f6;
+    flex-shrink: 0;
+}
+
+.stat-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.stat-divider {
+    width: 2px;
+    height: 40px;
+    background: #e5e7eb;
+    align-self: center;
+}
+
+/* Winner Section */
+.winner-section {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2.5rem;
+    border: 3px solid #10b981;
+    position: relative;
+    overflow: hidden;
+}
+
+.winner-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #10b981, #3b82f6);
+}
+
+.winner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.winner-badge i {
+    font-size: 1.25rem;
+}
+
+.winner-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5rem;
+}
+
+.winner-photo-wrapper {
+    flex-shrink: 0;
+}
+
+.winner-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 4px solid #10b981;
+    box-shadow: 0 8px 30px rgba(16, 185, 129, 0.3);
+}
+
+.winner-photo-placeholder {
+    width: 160px;
+    height: 160px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #10b981;
+}
+
+.winner-photo-placeholder i {
+    font-size: 5rem;
+    color: #d1d5db;
+}
+
+.winner-info {
+    flex-grow: 1;
+}
+
+.winner-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.winner-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.winner-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    color: #374151;
+}
+
+.winner-detail-item i {
+    font-size: 1.125rem;
+    color: #3b82f6;
+    width: 20px;
+}
+
+.winner-detail-item strong {
+    font-weight: 600;
+    min-width: 60px;
+}
+
+.winner-votes-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+    color: #065f46;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.2);
+    margin-bottom: 1.5rem;
+}
+
+.winner-votes-box i {
+    font-size: 1.5rem;
+    color: #10b981;
+}
+
+.winner-votes-box .votes-count {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #047857;
+}
+
+.winner-votes-box .votes-label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-left: 0.25rem;
+}
+
+.winner-votes-box .votes-percentage {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #065f46;
+    margin-left: 0.5rem;
+}
+
+/* Winner Actions */
+.winner-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn-detail {
+    flex: 1;
+    min-width: 140px;
+    padding: 12px 20px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    color: #374151;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn-detail:hover {
+    background: #e5e7eb;
+    border-color: #3b82f6;
+    color: #3b82f6;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+/* Results List */
+.results-list {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+.results-list-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #f3f4f6;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.results-list-title i {
+    font-size: 1.5rem;
+    color: #3b82f6;
+}
+
+.result-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    background: #f9fafb;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.result-item:last-child {
+    margin-bottom: 0;
+}
+
+.result-item:hover {
+    background: #f3f4f6;
+    border-color: #e5e7eb;
+    transform: translateX(4px);
+}
+
+.result-item.winner-item {
+    background: linear-gradient(135deg, #d1fae5 0%, #ecfdf5 100%);
+    border-color: #10b981;
+}
+
+.result-rank {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #6b7280;
+    font-size: 1.125rem;
+    flex-shrink: 0;
+}
+
+.result-rank i {
+    font-size: 1.5rem;
+}
+
+.result-rank span {
+    font-size: 1.125rem;
+}
+
+.result-rank.rank-1 { 
+    background: linear-gradient(135deg, #fbbf24, #f59e0b); 
+    color: white;
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.4);
+}
+
+.result-rank.rank-2 { 
+    background: linear-gradient(135deg, #94a3b8, #64748b); 
+    color: white;
+    box-shadow: 0 4px 12px rgba(148, 163, 184, 0.4);
+}
+
+.result-rank.rank-3 { 
+    background: linear-gradient(135deg, #ea580c, #c2410c); 
+    color: white;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.4);
+}
+
+.result-photo-wrapper {
+    flex-shrink: 0;
+}
+
+.result-photo {
+    width: 75px;
+    height: 75px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 2px solid #e5e7eb;
+}
+
+.result-photo-placeholder {
+    width: 75px;
+    height: 75px;
+    border-radius: 12px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #e5e7eb;
+}
+
+.result-photo-placeholder i {
+    font-size: 2.5rem;
+    color: #d1d5db;
+}
+
+.result-info {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.result-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.result-details {
+    font-size: 0.875rem;
+    color: #6b7280;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.result-details i {
+    color: #3b82f6;
+    font-size: 0.9rem;
+}
+
+.result-details .separator {
+    color: #d1d5db;
+    margin: 0 0.25rem;
+}
+
+.result-votes {
+    text-align: right;
+    flex-shrink: 0;
+    min-width: 100px;
+}
+
+.result-count {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.result-percentage {
+    font-size: 0.9375rem;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.result-progress {
+    width: 100px;
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 0.5rem;
+}
+
+.result-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #10b981);
+    border-radius: 10px;
+    transition: width 1s ease;
+}
+
+/* Empty State */
+.empty-state-small {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.empty-state-small i {
+    font-size: 3rem;
+    color: #d1d5db;
+    margin-bottom: 1rem;
+}
+
+.empty-state-small p {
+    color: #6b7280;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Quote Card - Reuse from voting */
+.quote-card {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 2rem;
+    border-radius: 16px;
+    border-left: 5px solid #3b82f6;
+    margin-top: 2rem;
+}
+
+.quote-card i {
+    font-size: 2rem;
+    color: #3b82f6;
+    opacity: 0.3;
+}
+
+.quote-text {
+    font-size: 1rem;
+    color: #1e40af;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 1rem 0 0;
+}
+
+/* Modal Styles - Reuse from voting */
+.modal-content {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bg-gradient-blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.bg-gradient-green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.lottie-icon-wrapper {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+    min-height: 80px;
+}
+
+.vision-content,
+.mission-content {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border-left: 4px solid #3b82f6;
+}
+
+.mission-content {
+    border-left-color: #10b981;
+}
+
+.modal-body {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.modal-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 4px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.modal-footer .btn-light {
+    background: #f1f5f9;
+    border: none;
+    color: #475569;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.modal-footer .btn-light:hover {
+    background: #e2e8f0;
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Extra Small Devices (< 576px) */
+@media (max-width: 575px) {
+    .hero-section {
+        padding: 1.5rem 0 1rem;
+    }
+    
+    .school-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1.25rem;
+    }
+    
+    .school-logo {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .school-name {
+        font-size: 1.15rem;
+    }
+    
+    .school-tagline {
+        font-size: 0.825rem;
+    }
+    
+    .school-info {
+        text-align: center;
+    }
+    
+    .page-title {
+        font-size: 1.4rem;
+    }
+    
+    .page-title i {
+        font-size: 1.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .stats-banner {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.25rem;
+    }
+    
+    .stat-item {
+        justify-content: center;
+        min-width: auto;
+    }
+    
+    .stat-divider {
+        width: 80%;
+        height: 2px;
+    }
+    
+    .winner-section {
+        padding: 1.5rem;
+    }
+    
+    .winner-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .winner-photo,
+    .winner-photo-placeholder {
+        width: 140px;
+        height: 140px;
+    }
+    
+    .winner-name {
+        font-size: 1.5rem;
+    }
+    
+    .winner-details {
+        align-items: center;
+    }
+    
+    .winner-votes-box {
+        font-size: 0.95rem;
+        padding: 0.875rem 1.25rem;
+    }
+    
+    .winner-votes-box .votes-count {
+        font-size: 1.25rem;
+    }
+    
+    .winner-actions {
+        width: 100%;
+    }
+    
+    .btn-detail {
+        min-width: auto;
+    }
+    
+    .results-list {
+        padding: 1.5rem;
+    }
+    
+    .results-list-title {
+        font-size: 1.1rem;
+    }
+    
+    .result-item {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1.25rem;
+    }
+    
+    .result-rank {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .result-rank i {
+        font-size: 1.25rem;
+    }
+    
+    .result-photo,
+    .result-photo-placeholder {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .result-info {
+        flex: 1 1 100%;
+        order: 3;
+    }
+    
+    .result-votes {
+        text-align: left;
+        min-width: auto;
+    }
+    
+    .result-count {
+        font-size: 1.5rem;
+    }
+    
+    .result-progress {
+        width: 80px;
+    }
+}
+
+/* Small Devices (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .school-banner {
+        gap: 1.25rem;
+    }
+    
+    .school-logo {
+        width: 75px;
+        height: 75px;
+    }
+    
+    .school-name {
+        font-size: 1.3rem;
+    }
+    
+    .page-title {
+        font-size: 1.6rem;
+    }
+    
+    .stats-banner {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    
+    .stat-item {
+        min-width: 45%;
+    }
+    
+    .stat-divider {
+        display: none;
+    }
+    
+    .winner-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+    
+    .winner-photo,
+    .winner-photo-placeholder {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .winner-details {
+        justify-content: center;
+    }
+}
+
+/* Medium Devices (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .winner-name {
+        font-size: 1.75rem;
+    }
+    
+    .result-item {
+        gap: 1.25rem;
+    }
+}
+
+/* Large Devices (992px+) */
+@media (min-width: 992px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* Extra Large Devices (1200px+) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1200px;
+    }
+}

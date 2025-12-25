@@ -1,0 +1,54 @@
+{
+    // =========================
+    // PHP & Intelephense
+    // =========================
+    "intelephense.diagnostics.undefinedTypes": false,
+    "intelephense.diagnostics.undefinedFunctions": false,
+    "intelephense.diagnostics.undefinedConstants": false,
+    "intelephense.diagnostics.undefinedClassConstants": false,
+    "intelephense.diagnostics.undefinedMethods": false,
+    "intelephense.diagnostics.undefinedProperties": false,
+
+    "php.suggest.basic": false,
+    "php.validate.enable": false,
+
+    // =========================
+    // Blade
+    // =========================
+    "files.associations": {
+        "*.blade.php": "blade"
+    },
+
+    "[blade]": {
+        "editor.defaultFormatter": "shufo.vscode-blade-formatter",
+        "editor.formatOnSave": true
+    },
+
+    "bladeFormatter.format.indentSize": 4,
+    "bladeFormatter.format.wrapLineLength": 120,
+
+    // =========================
+    // PHP Formatting
+    // =========================
+    "[php]": {
+        "editor.formatOnSave": true
+    },
+
+    // =========================
+    // Prettier (JS / CSS only)
+    // =========================
+    "prettier.disableLanguages": ["blade", "php"],
+
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    }
+}
