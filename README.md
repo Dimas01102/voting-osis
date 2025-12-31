@@ -247,7 +247,7 @@ Developed with ❤️ by [Dimas Dwi Prasetiyo]
 
 - **Email:** ddimasddpprasetiyo@gmail.com
 - **GitHub:** [-](https://github.com/Dimas01102)
-- **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourusername)
+- **LinkedIn:** [-]
 
 ## 🙏 Acknowledgments
 
